@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Studio Console logo">
+  <rect width="240" height="180" fill="#101e35"/>
+  <g opacity=".12" stroke="#78a8ff" fill="none"><path d="M0 30H240 M0 150H240 M30 0V180 M210 0V180"/></g>
+  <g transform="translate(48 12)" fill="none" stroke="#78a8ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 111L72 21 122 111Z M39 100L72 39 105 100Z M56 89L72 57 88 89Z"/></g>
+  </svg>

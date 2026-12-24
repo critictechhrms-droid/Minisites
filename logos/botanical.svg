@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Botanical Studio logo">
+  <rect width="240" height="180" fill="#e7f1df"/>
+  <g opacity=".12" stroke="#39734e" fill="none"><path d="M0 30H240 M0 150H240 M30 0V180 M210 0V180"/></g>
+  <g transform="translate(48 12)" fill="none" stroke="#39734e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M72 125Q12 89 34 21Q98 36 72 125Z M72 125Q132 89 110 21Q46 36 72 125Z M72 125V48"/></g>
+  </svg>

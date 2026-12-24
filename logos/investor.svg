@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Investor Brief logo">
+  <rect width="240" height="180" fill="#211b32"/>
+  <g opacity=".12" stroke="#c4a6ff" fill="none"><path d="M0 30H240 M0 150H240 M30 0V180 M210 0V180"/></g>
+  <g transform="translate(48 12)" fill="none" stroke="#c4a6ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M72 72L15 15L129 72Z" transform="rotate(0 72 72)"/><path d="M72 72L38 15L129 72Z" transform="rotate(72 72 72)"/><path d="M72 72L61 15L129 72Z" transform="rotate(144 72 72)"/><path d="M72 72L84 15L129 72Z" transform="rotate(216 72 72)"/><path d="M72 72L107 15L129 72Z" transform="rotate(288 72 72)"/></g>
+  </svg>

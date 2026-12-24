@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Instant Contact logo">
+  <rect width="240" height="180" fill="#f5e6da"/>
+  <g opacity=".12" stroke="#b85337" fill="none"><path d="M0 30H240 M0 150H240 M30 0V180 M210 0V180"/></g>
+  <g transform="translate(48 12)" fill="none" stroke="#b85337" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="72" cy="72" r="48"/><path d="M45 96Q55 45 99 38Q97 88 45 96Z"/></g>
+  </svg>

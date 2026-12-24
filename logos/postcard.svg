@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="The Company Postcard logo">
+  <rect width="240" height="180" fill="#f5d5b7"/>
+  <g opacity=".12" stroke="#9b4c32" fill="none"><path d="M0 30H240 M0 150H240 M30 0V180 M210 0V180"/></g>
+  <g transform="translate(48 12)" fill="none" stroke="#9b4c32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="15" y="30" width="114" height="84" rx="5"/><path d="M15 36L72 80 129 36 M15 114L53 70 M129 114L91 70"/></g>
+  </svg>

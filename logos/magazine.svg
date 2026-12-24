@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="The Company Journal logo">
+  <rect width="240" height="180" fill="#f0e7da"/>
+  <g opacity=".12" stroke="#773d4b" fill="none"><path d="M0 30H240 M0 150H240 M30 0V180 M210 0V180"/></g>
+  <g transform="translate(48 12)" fill="none" stroke="#773d4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="24" width="104" height="96" rx="3"/><path d="M34 45H110 M34 60H93 M34 75H110 M34 90H80"/></g>
+  </svg>

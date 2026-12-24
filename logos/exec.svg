@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Corporate Briefing logo">
+  <rect width="240" height="180" fill="#191510"/>
+  <g opacity=".12" stroke="#d9b66f" fill="none"><path d="M0 30H240 M0 150H240 M30 0V180 M210 0V180"/></g>
+  <g transform="translate(48 12)" fill="none" stroke="#d9b66f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M30 105V50L72 25 114 50V105L72 130Z"/><path d="M48 98V61L72 46 96 61V98L72 113Z"/></g>
+  </svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Contact Focus logo">
+  <rect width="240" height="180" fill="#eae6ff"/>
+  <g opacity=".12" stroke="#6450b5" fill="none"><path d="M0 30H240 M0 150H240 M30 0V180 M210 0V180"/></g>
+  <g transform="translate(48 12)" fill="none" stroke="#6450b5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="72" cy="72" r="48"/><circle cx="72" cy="72" r="25"/><path d="M72 10V35 M72 109V134 M10 72H35 M109 72H134"/></g>
+  </svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Export Navigator logo">
+  <rect width="240" height="180" fill="#d6edf3"/>
+  <g opacity=".12" stroke="#20778c" fill="none"><path d="M0 30H240 M0 150H240 M30 0V180 M210 0V180"/></g>
+  <g transform="translate(48 12)" fill="none" stroke="#20778c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34 Q43 10 72 34 T130 34"/><path d="M14 52 Q43 28 72 52 T130 52"/><path d="M14 70 Q43 46 72 70 T130 70"/><path d="M14 88 Q43 64 72 88 T130 88"/><path d="M14 106 Q43 82 72 106 T130 106"/></g>
+  </svg>

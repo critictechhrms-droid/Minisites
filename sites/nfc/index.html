@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="card-mode" content="nfc">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0c">
+  <title>Instant Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="collection.css">
+  <link rel="stylesheet" href="scenes.css">
+  <script src="assets/qr-library.js" defer></script>
+  <script src="catalog.js" defer></script>
+  <script src="profile.js" defer></script>
+  <script src="compositions.js" defer></script>
+  <script src="card.js" defer></script>
+</head>
+<body class="standalone" data-theme="gold" data-mode="exec">
+  <header class="toolbar">
+    <div class="brand"><img src="assets/identity.svg" alt=""><span>Digital Identity <small>Mini site collection</small></span></div>
+    <div class="controls"><div class="theme-control"><label for="experience">Experience</label>
+      <select id="experience"></select></div>
+    <div class="theme-control"><label for="theme">Theme</label>
+      <select id="theme">
+        <option value="auto">Mode default</option>
+        <option value="gold">Obsidian Gold</option>
+        <option value="cyber">Cyber Kinetic</option>
+        <option value="nordic">Nordic Editorial</option>
+      </select>
+    </div></div>
+  </header>
+  <main id="card" class="card" aria-label="Digital visiting card"></main>
+  <footer class="footer" id="card-footer">Digital Identity</footer>
+  <nav class="switcher" aria-label="Card projection">
+    <button type="button" data-mode="exec" aria-pressed="true"><span>01</span> Executive</button>
+    <button type="button" data-mode="studio" aria-pressed="false"><span>02</span> Creative</button>
+    <button type="button" data-mode="nfc" aria-pressed="false"><span>03</span> Quick connect</button>
+    <button type="button" id="more-modes">More</button>
+  </nav>
+  <dialog id="qr-dialog" aria-labelledby="qr-title">
+    <div class="dialog-head"><h2 id="qr-title">Scan this card</h2><button type="button" id="close-qr" aria-label="Close QR">×</button></div>
+    <div id="qr-image" class="qr-image"></div>
+    <p>Scan to open this projection.</p>
+    <button type="button" class="primary" id="qr-share">Share link</button>
+  </dialog>
+  <div id="notice" class="notice" role="status" aria-live="polite"></div>
+  <noscript>This card needs JavaScript to display its interactive features.</noscript>
+</body>
+</html>

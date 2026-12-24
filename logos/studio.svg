@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Studio Showcase logo">
+  <rect width="240" height="180" fill="#101728"/>
+  <g opacity=".12" stroke="#9cf368" fill="none"><path d="M0 30H240 M0 150H240 M30 0V180 M210 0V180"/></g>
+  <g transform="translate(48 12)" fill="none" stroke="#9cf368" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 24l-25 48 25 48"/><path d="M35 24l-25 48 25 48"/><path d="M50 24l-25 48 25 48"/><path d="M65 24l-25 48 25 48"/><path d="M80 24l-25 48 25 48"/><path d="M95 24l-25 48 25 48"/><path d="M110 24l-25 48 25 48"/></g>
+  </svg>
